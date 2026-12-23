@@ -150,6 +150,10 @@ C. Baud rate (dual 4M by default).
 
 ## 4. Troubleshooting
 
+### 4.0 Serial port remains occupied
+
+The serial port may not be released automatically after use. If connecting repeatedly during the same power cycle fails, disconnect the USB and network cables, close all processes that may be using the serial port (such as RSView and the configuration tool), power-cycle the LiDAR, and try again.
+
 ### 4.1 Windows
 
 #### 4.1.1 RSView Fails to Start

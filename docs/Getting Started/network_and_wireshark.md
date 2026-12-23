@@ -30,7 +30,7 @@ First, find the Product Manual that matches the RoboSense LiDAR you own and look
 The figure below illustrates the connection method using a screenshot from the Helios32 LiDAR Product Manual. Other LiDAR models follow the same principle.
 
 <figure className="doc-figure">
-  <img src={require('./images/network/image2.png').default} alt="Connection diagram showing LiDAR, interface box, power adapter and host computer" className="doc-figure-img" />
+  <img src={require('./images/network/image2.png').default} alt="Connection diagram showing the LiDAR, interface box and power adapter, with the data, synchronisation and power paths leading to the computer, switch, GPS and PTP time sources" className="doc-figure-img" />
   <figcaption className="doc-figure-caption">Figure 1: Connection diagram from the Helios32 Product Manual</figcaption>
 </figure>
 

@@ -151,7 +151,13 @@ According to the analysis of the LiDAR UDP packets in the **[Device Information 
 
 ***Note****: 0x03 corresponds to gPTP time synchronization mode; 0x01 corresponds to the time synchronization success status bit. The flag bit will only change when time is being provided (i.e., during time synchronization).*
 
-## 4. Precautions
+## 4. Verify the actual LiDAR clock
+
+After powering on, the LiDAR timestamp may initially be close to the Unix epoch (around 1970). A successful synchronization should bring the timestamp close to the current clock-source time.
+
+Use RSView, the SDK, or a Wireshark capture to verify the result. UDP packet verification is the most direct method because it exposes the synchronization mode, status, and timestamp in the LiDAR output. RSView and SDK timestamps are post-processed views of the same data.
+
+## 5. Precautions
 
 i. Connect the LiDAR directly to the master clock source to eliminate interference from intermediate links.
 

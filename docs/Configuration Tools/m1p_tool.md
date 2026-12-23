@@ -118,3 +118,5 @@ The UDS request area supports read and write operations for DIDs. The common DID
 2. The MSOP and DIFOP port numbers both range from 1025 to 65535, and they must not be set to the same value, to avoid port conflicts.
 3. **The LiDAR IP and the destination IP must stay in the same network segment**, otherwise the device will fail to connect properly.
 4. After modifying the LiDAR parameters with the tool, the LiDAR must be powered off and restarted for the parameters to take effect.
+5. Unlock the customer access before every DID write operation. The unlock sequence opens a 5-second command window; unlock again if the command times out.
+6. If a changed time synchronization mode does not take effect, confirm the LiDAR firmware version with RoboSense technical support.

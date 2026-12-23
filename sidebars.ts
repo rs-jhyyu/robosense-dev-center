@@ -41,6 +41,7 @@ const sidebars: SidebarsConfig = {
             'Getting Started/intro',
             'Getting Started/network_and_wireshark',
             'Getting Started/airylite_485',
+            'Getting Started/ec1_first_use',
           ],
         },
         {
